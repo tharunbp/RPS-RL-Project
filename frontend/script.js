@@ -1,6 +1,6 @@
 let action;
 const images = {
-    'stone': "assets/Stone.png",
+    'rock': "assets/Stone.png",
     'scissors': "assets/Scissor.png",
     'paper': "assets/Paper.png"
 };
@@ -43,7 +43,7 @@ function resultHandler(action,val){
 
     }
     const res=document .getElementsByClassName("result")[0];
-    if (action==="paper" && val==="scissor")||(action==="rock" && val==="paper")||(action==="scissor" && val==="stone") {
+    if ((action==="paper" && val==="scissors") || (action==="rock" && val==="paper") || (action==="scissors" && val==="rock") ){
         res.textContent("PLAYER WINS");
     }
     else if (action===val){
