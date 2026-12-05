@@ -1,11 +1,140 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>RPS</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    
+    <div class="navbar" id="home">
+        <h1>RPS</h1>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#play">Play</a></li>
+            <li><a href="#progress">AI Progress</a></li>
+        </ul>
+        <button class="b1">Play</button>
+    </div>
+
+    <div class="hero">
+        <h1>Reinforcement Learning Model</h1>
+        <p>Challenge the AI that learns and adapts to the strategy of the player.</p>
+        <button>Start Playing !!!</button>
+    </div>
+
+    <div class="g1" id="play">
+        <p>THE BATTLE BEGINS</p>
+        <h1>Stone Paper Scissors</h1>
+        <span>Choose your move and challenge the AI.</span>
+    </div>
+
+    <div class="game">
+        <div class="pc">
+            <h3>YOU</h3>
+            <div class="move-display" id="player-move">?</div>
+            <p>Your Move</p>
+        </div>
+
+        <div class="versus">VS</div>
+
+        <div class="pc">
+            <h3>AI OPPONENT</h3>
+            <div class="move-display" id="ai-move">?</div>
+            <p>AI Move</p>
+        </div>
+    </div>
+
+    <div class="result">
+        Make your move to begin!
+    </div>
+
+    <div class="cho">
+        <button class="cb" id="stone" data-move="stone">
+            <img src="assets/Stone.png" alt="Stone">
+            <h3>STONE</h3>
+        </button>
+
+        <button class="cb" id="scissors" data-move="scissors">
+            <img src="assets/Scissor.png" alt="Scissors">
+            <h3>SCISSORS</h3>
+        </button>
+
+        <button class="cb" id="paper" data-move="paper">
+            <img src="assets/Paper.png" alt="Paper">
+            <h3>PAPER</h3>
+        </button>
+    </div>
+
+    <div class="reset">
+        <button>Reset Game</button>
+    </div>
+
+    <!-- Scoreboard -->
+    <div class="sc">
+        <p>YOUR PERFORMANCE</p>
+        <h1>Scoreboard</h1>
+
+        <div class="sccards">
+            <div class="sc1">
+                <h3>YOUR WINS</h3>
+                <h1 id="wins">0</h1>
+            </div>
+
+            <div class="sc1">
+                <h3>AI WINS</h3>
+                <h1 id="losses">0</h1>
+            </div>
+
+            <div class="sc1">
+                <h3>DRAWS</h3>
+                <h1 id="draws">0</h1>
+            </div>
+
+            <div class="sc1">
+                <h3>TOTAL ROUNDS</h3>
+                <h1 id="rounds">0</h1>
+            </div>
+        </div>
+    </div>
+
+    <!-- AI Progress -->
+    <div class="ai" id="progress">
+        <p>INSIDE THE MACHINE</p>
+        <h1>AI Learning</h1>
+        <span>Watch how the AI adapts to your playing style.</span>
+
+        <div class="aic">
+            <div class="aic1">
+                <h3>LEARNING STATUS</h3>
+                <h2 id="learning-status">Waiting for first round</h2>
+            </div>
+
+            <div class="aic1">
+                <h3>AI STRATEGY</h3>
+                <h2 id="ai-strategy">Analyzing player</h2>
+            </div>
+
+            <div class="aic1">
+                <h3>PREDICTION ACCURACY</h3>
+                <h2 id="accuracy">--%</h2>
+            </div>
+
+            <div class="aic1">
+                <h3>ROUNDS LEARNED</h3>
+                <h2 id="learned">0</h2>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="f">
+        <h2>RPS</h2>
+        <p>Rock Paper Scissors | Reinforcement Learning Project</p>
+        <p class="cr">© 2026 RPS. Built with HTML, CSS and JavaScript.</p>
+    </div>
+
+    <script src="script.js"></script>
 </body>
 </html>
