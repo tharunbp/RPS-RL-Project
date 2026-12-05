@@ -1,0 +1,103 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+body{
+    background-color: #F7F5DF;
+    color: #35452F;
+}
+/* Navbar */
+.navbar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-left: 100px;
+    margin-right: 100px;
+    margin-top: 25px;
+    margin-bottom: 25px;
+}
+.navbar ul{
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+.navbar a{
+    text-decoration: none;
+    color: #35452F;
+    transition: color 0.3s ease;
+}
+.navbar a:hover{
+    color: #A5B77D;
+}
+.navbar button {
+    border-radius: 30px;
+    padding: 14px 34px;
+    background: #536B48;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+.navbar button:hover{
+    background-color: #71885D;
+}
+.navbar h1{
+    color: #35452F;
+}
+/* Hero */
+.hero{
+    text-align: center;
+    padding: 180px 20px;
+    background: #E9EDCF;
+}
+.hero h1{
+    color: #35452F;
+    margin-bottom: 20px;
+}
+.hero p{
+    color: #71885D;
+    font-size: 30px;
+    letter-spacing: 3px;
+    margin-bottom: 40px;
+}
+.hero button{
+    border-radius: 30px;
+    padding: 14px 34px;
+    background: #536B48;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+.hero button:hover{
+    background-color: #71885D;
+}
+/* Game */
+.g1 {
+    text-align: center;
+    margin-bottom: 40px;
+}
+.game{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 55px;
+    margin-bottom: 35px;
+}
+.game p{
+    margin-bottom: 40px;
+}
+.player-card {
+    background: #EFF0D9;
+    padding: 30px;
+    border-radius: 22px;
+    width: 220px;
+}
+.player-card h3 {
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+.versus {
+    color: #A5B77D;
+    font-weight: bold;
+}
