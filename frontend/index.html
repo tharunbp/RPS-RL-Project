@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>RPS</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="/static/style.css">
 </head>
 <body>
     <div class="navbar" id="home">
@@ -51,24 +51,24 @@
     </div>
 
     <div class="cho">
-        <button class="cb" id="stone" data-move="stone">
-            <img src="assets/Stone.png" alt="Stone">
+        <button class="cb" id="rock" data-move="stone">
+            <img src="/static/assets/Stone.png" alt="Stone">
             <h3>STONE</h3>
         </button>
 
         <button class="cb" id="scissors" data-move="scissors">
-            <img src="assets/Scissor.png" alt="Scissors">
+            <img src="/static/assets/Scissor.png" alt="Scissors">
             <h3>SCISSORS</h3>
         </button>
 
         <button class="cb" id="paper" data-move="paper">
-            <img src="assets/Paper.png" alt="Paper">
+            <img src="/static/assets/Paper.png" alt="Paper">
             <h3>PAPER</h3>
         </button>
     </div>
 
     <div class="reset">
-        <button>Reset Game</button>
+        <button class="reset">Reset Game</button>
     </div>
 
     <!-- Scoreboard -->
@@ -108,12 +108,12 @@
         <div class="aic">
             <div class="aic1">
                 <h3>LEARNING STATUS</h3>
-                <h2 id="learning-status">Waiting for first round</h2>
+                <h2 id="learning-status">Reinforcement Learning</h2>
             </div>
 
             <div class="aic1">
                 <h3>AI STRATEGY</h3>
-                <h2 id="ai-strategy">Analyzing player</h2>
+                <h2 id="ai-strategy">Adapting to Player's Move</h2>
             </div>
 
             <div class="aic1">
@@ -135,6 +135,6 @@
         <p class="cr">© 2026 RPS. Built with HTML, CSS and JavaScript.</p>
     </div>
 
-    <script src="script.js"></script>
+    <script src="/static/script.js"></script>
 </body>
 </html>
